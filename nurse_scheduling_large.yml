@@ -1,0 +1,131 @@
+nurses:
+  - working_days: 1
+    effort_level: 1
+  - working_days: 2
+    effort_level: 4
+  - working_days: 4
+    effort_level: 2
+  - working_days: 4
+    effort_level: 3
+  - working_days: 2
+    effort_level: 1
+  - working_days: 2
+    effort_level: 4
+  - working_days: 1
+    effort_level: 2
+  - working_days: 2
+    effort_level: 3
+  - working_days: 2
+    effort_level: 2
+  - working_days: 1
+    effort_level: 4
+  - working_days: 2
+    effort_level: 4
+  - working_days: 1
+    effort_level: 3
+  - working_days: 2
+    effort_level: 4
+  - working_days: 2
+    effort_level: 1
+  - working_days: 3
+    effort_level: 3
+  - working_days: 2
+    effort_level: 4
+  - working_days: 2
+    effort_level: 1
+  - working_days: 1
+    effort_level: 3
+  - working_days: 3
+    effort_level: 4
+  - working_days: 2
+    effort_level: 1
+  - working_days: 1
+    effort_level: 2
+  - working_days: 1
+    effort_level: 1
+  - working_days: 2
+    effort_level: 4
+  - working_days: 4
+    effort_level: 2
+  - working_days: 4
+    effort_level: 3
+  - working_days: 2
+    effort_level: 1
+  - working_days: 2
+    effort_level: 4
+  - working_days: 1
+    effort_level: 2
+  - working_days: 2
+    effort_level: 3
+  - working_days: 2
+    effort_level: 2
+  - working_days: 1
+    effort_level: 4
+  - working_days: 2
+    effort_level: 4
+  - working_days: 1
+    effort_level: 3
+  - working_days: 2
+    effort_level: 4
+  - working_days: 2
+    effort_level: 1
+  - working_days: 3
+    effort_level: 3
+  - working_days: 2
+    effort_level: 4
+
+
+days:
+  - workload: 4
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 2
+  - workload: 4
+  - workload: 5
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 3
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 2
+  - workload: 4
+  - workload: 5
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 3
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 2
+  - workload: 4
+  - workload: 5
+  - workload: 4
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 3
+  - workload: 5
+  - workload: 3
+  - workload: 4
+  - workload: 4

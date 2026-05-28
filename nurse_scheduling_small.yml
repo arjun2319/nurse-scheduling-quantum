@@ -1,0 +1,14 @@
+nurses:
+  - working_days: 1
+    effort_level: 1
+  - working_days: 1
+    effort_level: 4
+  - working_days: 2
+    effort_level: 2
+  - working_days: 2
+    effort_level: 3
+
+days:
+  - workload: 5
+  - workload: 5
+  - workload: 5
